@@ -5,6 +5,14 @@ This project explores how image-level annotations can be used to identify and lo
 
 ResNet-18 is used for multi-label classification, while Grad-CAM generates class activation maps and segmentation pseudo-masks.
 
+
+
+<img width="2065" height="628" alt="image" src="https://github.com/user-attachments/assets/462dc27d-43e3-4ce1-b405-f2f8aa5675db" />
+
+<img width="2065" height="628" alt="image" src="https://github.com/user-attachments/assets/5d5cced0-c354-4c60-8fce-f66e2658b181" />
+
+
+
 ## Technologies
 
 Python, PyTorch, ResNet-18, Grad-CAM, NumPy, Scikit-learn and Matplotlib.

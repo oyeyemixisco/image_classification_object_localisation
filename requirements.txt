@@ -1,0 +1,7 @@
+torch>=2.2,<3
+torchvision>=0.17,<1
+numpy>=1.26,<3
+Pillow>=10
+scikit-learn>=1.4
+matplotlib>=3.8
+pytest>=8

@@ -1,0 +1,29 @@
+{
+  "dataset": "synthetic",
+  "train_images": 120,
+  "validation_images": 40,
+  "epochs": 6,
+  "pretrained": false,
+  "seed": 42,
+  "image_size": 96,
+  "classification_threshold": 0.5,
+  "cam_threshold": 0.35,
+  "classification_mAP": 0.9999999999999999,
+  "macro_F1": 0.9945355191256832,
+  "foreground_mIoU": 0.20811614261270775,
+  "background_IoU": 0.27524869191837703,
+  "per_class_IoU": {
+    "background": 0.27524869191837703,
+    "rectangle": 0.2361916060523552,
+    "circle": 0.23789135342035528,
+    "triangle": 0.1502654683654127
+  },
+  "training_loss": [
+    0.44940621219575405,
+    0.1625647684559226,
+    0.05915188463404775,
+    0.06241536815650761,
+    0.02473269321490079,
+    0.01721795240882784
+  ]
+}
